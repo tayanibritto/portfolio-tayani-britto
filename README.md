@@ -6,31 +6,26 @@ Portfólio profissional desenvolvido para apresentar experiências, projetos, fo
 
 Este projeto foi desenvolvido para consolidar conhecimentos em React, Next.js e TypeScript, além de apresentar projetos reais de automação de processos aplicados à área da educação pública.
 
-## Pré-requisitos
+## Funcionalidades
 
-Antes de executar o projeto, certifique-se de possuir:
-
-- Node.js 24.x
-- npm 11.x
-
-Verifique as versões instaladas:
-
-```bash
-node-v
-```
-
-```bash
-npm-v
-```
+- Tema claro e escuro
+- Navegação por âncoras
+- Páginas 404 e de erro inesperado personalizadas
+- SEO com Metadata API
+- Open Graph
+- Sitemap XML e configuração de robots.txt
+- Robots.txt
+- Testes automatizados
+- Deploy automatizado
 
 ## Tecnologias
 
-- Next.js 16.3.5
+- Next.js 16.5.3
 - React 19
 - TypeScript
 - Bootstrap 5
 - Jest
-- Testing Library
+- React Testing Library
 - ESLint
 - Prettier
 - Husky
@@ -38,48 +33,8 @@ npm-v
 - GitHub Actions
 - Vercel
 - Resend
-
-## Funcionalidades
-
-- Tema claro e escuro
-- Navegação por âncoras
-- Páginas 404 e 500 personalizadas
-- SEO com Metadata API
-- Open Graph
-- Sitemap automático
-- Robots.txt
-- Testes automatizados
-- Deploy automatizado
-
-## Passos para clonar e rodar
-
-```bash
-git clone https://github.com/tayanibritto/portfolio-tayani-britto.git
-```
-
-```bash
-cd portfolio-tayani-britto
-```
-
-```bash
-npm install
-```
-
-```bash
-npm run dev
-```
-
-## Qualidade
-
-O projeto utiliza:
-
-- ESLint
-- Prettier
-- Husky
-- Commitlint
-- Jest
-- GitHub Actions
-- Formulário controlado por API: Resend
+- Zod
+- React Form Hook
 
 ## Projetos Apresentados
 
@@ -100,10 +55,92 @@ Tecnologias: Python, OpenPyXL e Pandas.
 
 ### Portfólio Profissional
 
-Este mesmo portfólio! Além de apresentar minha experiência profissional, projetos, formação e competência técnica, ainda é meu projeto final do curso de Front-End realizado na EBAC - Escola Britânica de Artes Criativas & Tecnologia.
+Este mesmo portfólio! Além de apresentar minha experiência profissional, projetos, formação e competências técnicas, também foi desenvolvido como projeto final do curso de Front-End da EBAC (Escola Britânica de Artes Criativas e Tecnologia).
 Tecnologias: Next.js, React, TypeScript, Bootstrap e Jest.
 
-## Deploy
+### SisScholarInv
+
+Sistema em Python para análise visual de inventários escolares da SEDUC/SP. Ele permite identificar rapidamente a situação dos equipamentos de uma unidade escolar.
+Tecnologias: Python, Tkinter, Pandas, OpenPyXL e Matplotlib.
+
+## Pré-requisitos
+
+Antes de executar o projeto, certifique-se de possuir:
+
+- Node.js 24.x
+- npm 11.x
+
+Verifique as versões instaladas:
+
+```bash
+node -v
+```
+
+```bash
+npm -v
+```
+
+## Passos para clonar e rodar
+
+```bash
+git clone https://github.com/tayanibritto/portfolio-tayani-britto.git
+```
+
+```shell
+cd portfolio-tayani-britto
+```
+
+Para instalar as dependências conforme as versões registradas no package-lock.json, execute:
+
+```shell
+npm ci
+```
+
+Para adicionar ou atualizar dependências, execute `npm install` com os pacotes desejados.
+
+```shell
+npm run dev
+```
+
+## Testes e Validações
+
+O projeto utiliza Jest e React Testing Library para realização de testes automatizados dos componentes e da API.
+
+Para executar os testes:
+
+```shell
+npm test
+```
+
+Para verificar o ESLint:
+
+```shell
+npm run lint
+```
+
+Para verificar a formatação:
+
+```shell
+npm run format:check
+```
+
+Para gerar o build de produção:
+
+```shell
+npm run build
+```
+
+## Segurança do formulário
+
+O formulário de contato utiliza React Hook Form e Zod para validação dos dados. A API realiza uma segunda validação no servidor, implementa proteção um campo honeypot para reduzir envios automatizados, escape de HTML para tratar conteúdo não confiável e tratamento de erros na integração com o Resend..
+
+## Auditoria de dependências
+
+As dependências são verificadas utilizando `npm audit`. O projeto passou por atualizações de segurança, incluindo a atualização do Next.js e a correção de inconsistências no lockfile para garantir instalações reproduzíveis no Windows e no Linux.
+
+## Integração Contínua e Deploy
+
+O projeto utiliza GitHub Actions para executar automaticamente verificações de formatação, ESLint, testes automatizados e build durante as Pull Requests. O deploy é realizado pela Vercel após a integração das alterações à branch principal, conforme a configuração do projeto.
 
 Projeto publicado na Vercel: [Portfólio Online](https://tayanibritto-dev.vercel.app/)
 
